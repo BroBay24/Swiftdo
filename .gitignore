@@ -1,0 +1,99 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# MyPy
+.mypy_cache/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / debug files
+*.log
+logs/
+debug.log
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
+
+# Environment variables / secrets
+.env
+.env.*.local
+.env.local
+.env.* 
+
+# Database / runtime files
+*.sqlite3
+*.db
+*.pid
+*.sock
+
+# Docker / compose local volumes
+postgres_data/
+odoo_data/
+redis_data/
+*.pem
+
+# Odoo specific (filestore / temp)
+filestore/
+*.filestore
+/var/lib/odoo/
+odoo.log
+
+# Cache / temporary
+.cache/
+__pycache__/
+thumbs.db
+
+# Coverage reports
+.coverage
+coverage.xml
+
+# Others
+*.swp
+*~
+.idea/
+```
